@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Registration Form | Divith M</title><link rel="stylesheet" href="assets/style.css"></head>
+<body><header class="site-header"><a class="brand" href="index.html">DM<span>.</span></a><nav><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a><a class="active" href="registration.html">Registration</a></nav></header>
+<main class="page-wrap narrow"><section class="page-heading"><p class="eyebrow">ASSIGNMENT 2</p><h1>Online Registration</h1><p>Enter your details and submit the form to view a formatted confirmation.</p></section>
+<form class="form-card" action="submit.php" method="POST" id="registrationForm">
+<div class="form-grid">
+<label>Full Name<input type="text" name="fullname" required maxlength="80" placeholder="Enter your full name"></label>
+<label>Email Address<input type="email" name="email" required maxlength="120" placeholder="name@example.com"></label>
+<label>Mobile Number<input type="tel" name="phone" required pattern="[0-9+() -]{8,18}" placeholder="+91 9876543210"></label>
+<label>Date of Birth<input type="date" name="dob" required></label>
+<label>Gender<select name="gender" required><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option><option>Prefer not to say</option></select></label>
+<label>Course / Department<input type="text" name="course" required maxlength="100" placeholder="e.g. Computer Science Engineering"></label>
+<label class="full">Address<textarea name="address" rows="3" required maxlength="400" placeholder="Enter your address"></textarea></label>
+<label class="full">Why are you registering?<textarea name="reason" rows="3" maxlength="500" placeholder="Optional"></textarea></label>
+</div>
+<label class="check-label"><input type="checkbox" name="declaration" value="yes" required> I confirm that the information entered is correct.</label>
+<button class="button" type="submit">Submit Registration</button>
+<p class="form-note">Demonstration form: submitted details are displayed by the PHP page and are not stored in a database.</p>
+</form></main><footer>© <span id="year"></span> Divith M</footer><script src="assets/script.js"></script></body></html>
